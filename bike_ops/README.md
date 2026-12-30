@@ -43,7 +43,6 @@ Outputs in `--out`: six PNG plots, `summary.txt`, `crosscheck.csv`.
 - Temperature is UCI-normalised (value x 41 = degrees C), binned in 5-degree steps.
 
 ## Suggested team split
-1. Dataset/setup: download, folder layout, `loader.py`, `records.py`.
-2. Aggregation: `analysis.py`.
-3. Visualization: `plots.py`, `report.py`.
-4. Cross-validation/testing/docs: `crosscheck.py`, `tests/`, this README.
+1. Dataset/setup(Nam): download, folder layout, `loader.py`, `records.py`.
+2. Aggregation, Visualization(Phat): `analysis.py`, `plots.py`, `report.py`.
+3. Cross-validation/testing/docs(Tien): `crosscheck.py`, `tests/`, this README.
