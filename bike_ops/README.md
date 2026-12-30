@@ -41,8 +41,6 @@ Outputs in `--out`: six PNG plots, `summary.txt`, `crosscheck.csv`.
 - Season labels are neutral ("Season 1-4"); the report prints the months each season actually covers
   because the UCI description of season numbers should be checked against the data rather than assumed.
 - Temperature is UCI-normalised (value x 41 = degrees C), binned in 5-degree steps.
-- Run on the real files and **re-read the generated summary**: the text is computed, but any
-  interpretation you write in your report must come from your real results, not the demo's.
 
 ## Suggested team split
 1. Dataset/setup: download, folder layout, `loader.py`, `records.py`.

@@ -44,9 +44,8 @@ def summary_text(res: AnalysisResult, hour_load=None, day_load=None, cross_rows=
 
     L += ["DEMAND PATTERNS", "---------------"]
     a = res.peaks["all"]
-    L.append(f"Peak hours (all days)   : {_hrs(a)}  "
-             f"[mean {', '.join(f'{res.profiles['all'][h]:.0f}' for h in a)} rentals/h]")
-    L.append(f"  weekday peaks         : {_hrs(res.peaks['weekday'])}")
+    means = ", ".join(f"{res.profiles['all'][h]:.0f}" for h in a)
+    L.append(f"Peak hours (all days)   : {_hrs(a)}  [mean {means} rentals/h]")    L.append(f"  weekday peaks         : {_hrs(res.peaks['weekday'])}")
     L.append(f"  weekend peaks         : {_hrs(res.peaks['weekend'])}")
     lo = res.lows["all"]
     L.append(f"Low-demand hours        : {_hrs(lo)}")
