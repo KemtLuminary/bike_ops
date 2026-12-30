@@ -31,7 +31,7 @@ Outputs in `--out`: six PNG plots, `summary.txt`, `crosscheck.csv`.
 | >=4 plots + text summary | `plots.py` (6 plots), `report.py` |
 | >=5 edge/invalid tests | `tests/` (24 tests) |
 
-## Design notes (good for the write-up)
+## Design notes
 - Rows with an *error* issue are excluded; rows with only a *warning* (humidity exactly 0) are kept.
   Missing values (blank/NA) are reported separately from impossible ones (out of range, non-numeric,
   cnt != casual+registered, date/weekday/month mismatch, duplicate date+hour).
