@@ -13,7 +13,7 @@ Download the official ZIP from the UCI Bike Sharing Dataset page, extract it, an
     python main.py --data-dir data --month 7 --year 2012 --peak-n 4 --low-n 5
     python main.py --data-dir data --check-dates 2011-01-01,2012-06-15
     python main.py --data-dir data --interactive                    # pick season/month repeatedly
-    python main.py --demo                                           # SYNTHETIC data, for trying the app
+    python main.py --demo
     python -m pytest -q
 
 Outputs in `--out`: six PNG plots, `summary.txt`, `crosscheck.csv`.
@@ -31,7 +31,7 @@ Outputs in `--out`: six PNG plots, `summary.txt`, `crosscheck.csv`.
 | >=4 plots + text summary | `plots.py` (6 plots), `report.py` |
 | >=5 edge/invalid tests | `tests/` (24 tests) |
 
-## Design notes (good for the write-up)
+## Design notes
 - Rows with an *error* issue are excluded; rows with only a *warning* (humidity exactly 0) are kept.
   Missing values (blank/NA) are reported separately from impossible ones (out of range, non-numeric,
   cnt != casual+registered, date/weekday/month mismatch, duplicate date+hour).
@@ -43,7 +43,6 @@ Outputs in `--out`: six PNG plots, `summary.txt`, `crosscheck.csv`.
 - Temperature is UCI-normalised (value x 41 = degrees C), binned in 5-degree steps.
 
 ## Suggested team split
-1. Dataset/setup: download, folder layout, `loader.py`, `records.py`.
-2. Aggregation: `analysis.py`.
-3. Visualization: `plots.py`, `report.py`.
-4. Cross-validation/testing/docs: `crosscheck.py`, `tests/`, this README.
+1. Dataset/setup(Nam): download, folder layout, `loader.py`, `records.py`.
+2. Aggregation, Visualization(Phat): `analysis.py`, `plots.py`, `report.py`.
+3. Cross-validation/testing/docs(Tien): `crosscheck.py`, `tests/`, this README.
